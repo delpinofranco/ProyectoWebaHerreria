@@ -1,277 +1,368 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <title>Herreria hyj</title>
+    <meta name="description" content="Herrería HyJ en Roldán, Santa Fe. Diseño y fabricación de portones, rejas, techos, pérgolas y estructuras metálicas a medida.">
+    <meta name="theme-color" content="#C8913D">
+    <title>Herrería HyJ | Portones, rejas y estructuras en Roldán</title>
 
+    <link rel="icon" href="./img/logo.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./style/style.css">
 </head>
 <body>
-    <header >
-       <div class="logo-placeholder">
-              <span class="logo-main">HyJ</span>
-              <span class="logo-sub">HERRERÍA</span>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#inicio" class="logo" aria-label="Herrería HyJ - Inicio">
+                <span class="logo-main">HyJ</span>
+                <span class="logo-sub">Herrería</span>
+            </a>
+
+            <nav id="nava" class="nav" aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="#inicio"><i class="fa-solid fa-house"></i>Inicio</a></li>
+                    <li><a href="#nos"><i class="fa-solid fa-user-group"></i>Nosotros</a></li>
+                    <li><a href="#gal"><i class="fa-solid fa-images"></i>Trabajos</a></li>
+                    <li><a href="#servicios"><i class="fa-solid fa-screwdriver-wrench"></i>Servicios</a></li>
+                </ul>
+                <a class="btn btn-primary btn-sm nav-cta" href="#contacto">Contacto</a>
+            </nav>
+
+            <button id="hambur" class="btn-hamb" aria-label="Abrir menú" aria-controls="nava" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
         </div>
-        <nav id="nava" class="nav-container">
-           
-
-            <ul class="container-opciones">
-                <li ><a href="#inicio"><i class="fa-solid fa-house"></i>Inicio</a></li>
-                <li ><a href="#nos"><i class="fa-solid fa-user-group"></i>Nosotros</a></li>
-                <li><a href="#gal"><i class="fa-solid fa-briefcase"></i>Trabajo</a></li>
-                <li class="list-redes"><a href=""><i class="fa-solid fa-globe"></i> Redes sociales</a></li>
-              
-                <li class="redes-responsive"> 
-                    <div class="redes whatsapp">
-                        <a href="https://wa.me/5493411234567" target="_blank" class="whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i>
-                        </a>
-                    </div>
-                    <div class="redes facebook">
-                        <a href="https://facebook.com" target="_blank" class="facebook">
-                        <i class="fa-brands fa-facebook-f"></i>
-                        </a>
-                    </div>
-                    <div class="redes instagram">
-                         <a href="https://instagram.com" target="_blank" class="instagram">
-                            <i class="fa-brands fa-instagram"></i>
-                        </a>
-                     </div>
-                </li>
-                
-            </ul> 
-            
-            <a class="btn-contact" href="">Contacto</a>   
-        </nav>
-        <button id="hambur" class="btn-hamb">
-            <i class="fa-solid fa-bars"></i>
-        </button>
-        <button id="cerrar" class="btn-cerrar">&times;</button>
-        
     </header>
+
     <main>
-        <section class="hero reveal" id="inicio">
-            <div class="container-hero">
-                  <div class="container-info">
-                        <span class="hero-subtitle">
-                            DISEÑAMOS Y FABRICAMOS
-                        </span>
-
-                    <h1 class="hero-title">
-                        SOLUCIONES <br>
-                        EN <span>HERRERÍA</span>
-                    </h1>
-
-                
+        <section class="hero" id="inicio">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <span class="hero-badge"><i class="fa-solid fa-location-dot"></i> Roldán, Santa Fe</span>
+                    <h1 class="hero-title">Soluciones en <span>herrería</span> a medida</h1>
+                    <p class="hero-text">
+                        Diseñamos y fabricamos portones, rejas, techos y estructuras metálicas con materiales de primera calidad y terminaciones pensadas para durar.
+                    </p>
                     <div class="hero-buttons">
-                        <a href="#" class="btn">
-                            PEDÍ TU PRESUPUESTO    
+                        <a class="btn btn-primary" href="https://wa.me/5493411234567" target="_blank" rel="noopener noreferrer">
+                            Pedí tu presupuesto <i class="fa-solid fa-arrow-right"></i>
                         </a>
-                        <a href="#" class="btn">
-                            VER TRABAJOS
-                        </a>
+                        <a class="btn btn-outline" href="#gal">Ver trabajos</a>
+                    </div>
+                    <ul class="hero-features">
+                        <li><i class="fa-solid fa-circle-check"></i> Más de 10 años de experiencia</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Materiales de primera calidad</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Presupuestos sin cargo</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="nos" class="section about">
+            <div class="container about-grid">
+                <div class="about-media reveal">
+                    <img src="./img/img2.jpeg" alt="Portón corredizo de hierro fabricado por Herrería HyJ" loading="lazy">
+                    <div class="about-badge">
+                        <strong>+10</strong>
+                        <span>años de experiencia</span>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <span class="eyebrow">Sobre nosotros</span>
+                    <h2>Herrería <span>HyJ</span></h2>
+                    <p>
+                        Somos un taller especializado en trabajos de herrería con años de experiencia brindando soluciones seguras, duraderas y estéticas. Nos enfocamos en la calidad, el detalle y la satisfacción de nuestros clientes.
+                    </p>
+
+                    <div class="benefits-grid">
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fa-solid fa-award"></i></span>
+                            <div>
+                                <strong>Experiencia</strong>
+                                <span>Más de 10 años en el rubro</span>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fa-solid fa-layer-group"></i></span>
+                            <div>
+                                <strong>Calidad</strong>
+                                <span>Materiales de primera calidad</span>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fa-solid fa-handshake"></i></span>
+                            <div>
+                                <strong>Atención</strong>
+                                <span>Asesoramiento personalizado</span>
+                            </div>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                            <div>
+                                <strong>Presupuestos</strong>
+                                <span>Sin cargo y sin compromiso</span>
+                            </div>
                         </div>
                     </div>
-                </div>                
-     
-  
-       
-</section>
 
- <section id="nos" class="primer-section reveal">
-    <div class="container-sobrenostros">
-        <div class="contenido">
-            <h3>Sobre nosotros</h3>
-            <h1>Herreria <span>HyJ</span></h1>
-             <br>
-            <p>
-            Somos un taller especializado en trabajos de herrería con años de experiencia brindando soluciones seguras, duraderas y estéticas.
-            Nos enfocamos en la calidad, el detalle y la satisfacción de nuestros clientes.
-            </p>
-            <br>
-           
-            <div class="beneficios">
-
-                <div class="beneficio">
-                    <i class="fa-regular fa-circle-check"></i>
-                    <span>Más de 10 años de experiencia</span>
+                    <a class="btn btn-dark" href="#contacto">Hablemos de tu proyecto</a>
                 </div>
-
-                <div class="beneficio">
-                    <i class="fa-regular fa-circle-check"></i>
-                    <span>Materiales de primera calidad</span>
-                </div>
-
-                <div class="beneficio">
-                    <i class="fa-regular fa-circle-check"></i>
-                    <span>Atención personalizada</span>
-                </div>
-
-                <div class="beneficio">
-                    <i class="fa-regular fa-circle-check"></i>
-                    <span>Presupuestos sin cargo</span>
-                </div>
-
-             </div>
-        </div>
-   
-
-        <div class="imgcont">
-          <img class="imgcon" src="./img/img2.jpeg" alt="">
-        </div>     
-    </div>
-</section> 
-
-<section class="proceso-section reveal">
-
-    <div class="title-trabajos">
-        <h2>Procesos<span> de trabajo</span></h2>
-        <div class="borde"></div>
-    </div>
-
-    <div class="timeline">
-        <div class="paso">
-            <div class="icono">
-                <i class="fa-solid fa-comments"></i>
             </div>
-            <h3>1. Consulta</h3>
-            <p>
-                Escuchamos tu idea, analizamos tus necesidades y respondemos todas tus consultas.
-            </p>
-        </div>
+        </section>
 
-        <div class="paso">
-            <div class="icono">
-                <i class="fa-solid fa-ruler-combined"></i>
-            </div>
-            <h3>2. Presupuesto</h3>
-            <p>
-                Realizamos la medición y elaboramos un presupuesto sin compromiso.
-            </p>
-        </div>
-
-        <div class="paso">
-            <div class="icono">
-                <i class="fa-solid fa-hammer"></i>
-            </div>
-            <h3>3. Fabricación</h3>
-            <p>
-                Fabricamos cada trabajo utilizando materiales de primera calidad.
-            </p>
-        </div>
-
-        <div class="paso">
-            <div class="icono">
-                <i class="fa-solid fa-house-circle-check"></i>
-            </div>
-            <h3>4. Instalación</h3>
-            <p>
-                Instalamos el trabajo y verificamos que todo quede perfecto.
-            </p>
-        </div>
-
-    </div>
-</section>
-
-
-
-<section class="galeria-contenedor reveal" id="gal">
-  <div class="galeria">
-        
-        <img id="img1" src="./img/img1.jpeg" alt="">
-        <div id="cont" class="miniaturas">
-               
-
-        </div> 
-    </div>
-    <button id="s" class="btns">></button>
-    <button id="a" class="btna"><</button>
-
-</section>
-<section class="seccion-servicio reveal">
-    
-   <div class="title-servicio">
-        <h2>Nuestro <span>servicios</span></h2>
-        <div class="borde"></div>
-    </div>
-
-
-  <div class="procesos">  
- 
-    <div class="servicio">
-      <i class="fa-solid fa-helmet-safety"></i>
-      <h3>Techos y Estructuras</h3>
-    </div>
-
-    <div class="servicio">
-        <i class="fa-solid fa-fire-burner"></i>
-        <h3>Parrillas</h3>
-    </div>
-
-    <div class="servicio">
-        <i class="fa-solid fa-chair"></i>
-        <h3>Muebles de Hierro</h3>
-    </div>
-
-    <div class="servicio">
-        <i class="fa-solid fa-screwdriver-wrench"></i>
-        <h3>Reparaciones</h3>
-    </div>
-
-  </div>  
-</section> 
-         
-  </main>
-   <footer class="reveal" >
-  
-    <div class="ubicacion">
-        <h2>Nos <span>ubicamos</span></h2>
-        <iframe  loading="lazy"
-            allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d837.5166775633147!2d-60.89583916016311!3d-32.896404439901794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b6496547d1050b%3A0x96db75634cc8f606!2sPeru%20524%2C%20Rold%C3%A1n%2C%20Santa%20Fe!5e0!3m2!1ses!2sar!4v1782568641289!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-    <div class="contacto">
-        
-     
-        <div class="contacto-col">
-            
-            <ul class="conatainer-info">
-              <li><i class="fa-solid fa-phone"></i> <span>341 123 4567</span></li>
-              <li><i class="fa-solid fa-location-dot"></i> <span>Roldán, Santa Fe, Argentina</span></li>
-              <li><i class="fa-solid fa-clock"></i> <span>Lunes a Sabado de 8 a 16 hs</span></li>
-            </ul>
-
-              <div class="social-links">
-
-                <div class="titulo-redes">
-                    <h3>Redes sociales</h3>
+        <section class="section process">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Cómo trabajamos</span>
+                    <h2>Procesos <span>de trabajo</span></h2>
+                    <p>Un proceso claro y ordenado, desde la primera consulta hasta la instalación final.</p>
+                    <span class="section-line"></span>
                 </div>
 
-            <div class="redes-sociales">
-                <a href="https://facebook.com" target="_blank" class="facebook">
-                <i class="fa-brands fa-facebook-f"></i>
+                <div class="timeline">
+                    <article class="step reveal">
+                        <span class="step-num">01</span>
+                        <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>Consulta</h3>
+                        <p>Escuchamos tu idea, analizamos tus necesidades y respondemos todas tus consultas.</p>
+                    </article>
+
+                    <article class="step reveal">
+                        <span class="step-num">02</span>
+                        <div class="step-icon"><i class="fa-solid fa-ruler-combined"></i></div>
+                        <h3>Presupuesto</h3>
+                        <p>Realizamos la medición y elaboramos un presupuesto sin compromiso.</p>
+                    </article>
+
+                    <article class="step reveal">
+                        <span class="step-num">03</span>
+                        <div class="step-icon"><i class="fa-solid fa-hammer"></i></div>
+                        <h3>Fabricación</h3>
+                        <p>Fabricamos cada trabajo utilizando materiales de primera calidad.</p>
+                    </article>
+
+                    <article class="step reveal">
+                        <span class="step-num">04</span>
+                        <div class="step-icon"><i class="fa-solid fa-house-circle-check"></i></div>
+                        <h3>Instalación</h3>
+                        <p>Instalamos el trabajo y verificamos que todo quede perfecto.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery" id="gal">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Nuestro portfolio</span>
+                    <h2>Nuestros <span>trabajos</span></h2>
+                    <p>Explorá algunos de los trabajos que realizamos. Elegí una categoría para ver más.</p>
+                    <span class="section-line"></span>
+                </div>
+
+                <div class="galeria-filtros">
+                    <div class="filtro-botones">
+                        <input class="filtro-input" type="radio" name="categoria" id="cat-todos" checked>
+                        <label class="filtro-btn" for="cat-todos">Todos</label>
+
+                        <input class="filtro-input" type="radio" name="categoria" id="cat-portones">
+                        <label class="filtro-btn" for="cat-portones">Portones</label>
+
+                        <input class="filtro-input" type="radio" name="categoria" id="cat-rejas">
+                        <label class="filtro-btn" for="cat-rejas">Rejas</label>
+
+                        <input class="filtro-input" type="radio" name="categoria" id="cat-techos">
+                        <label class="filtro-btn" for="cat-techos">Techos y pérgolas</label>
+
+                        <input class="filtro-input" type="radio" name="categoria" id="cat-estructuras">
+                        <label class="filtro-btn" for="cat-estructuras">Estructuras</label>
+                    </div>
+
+                    <div class="galeria-grid">
+                        <figure class="galeria-item" data-categoria="portones rejas">
+                            <img src="./img/img1.jpeg" alt="Portón corredizo de hierro con reja perimetral" loading="lazy">
+                            <figcaption>Portón corredizo con reja</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="portones">
+                            <img src="./img/img2.jpeg" alt="Portón corredizo de doble hoja color negro" loading="lazy">
+                            <figcaption>Portón corredizo de doble hoja</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="rejas">
+                            <img src="./img/img3.jpeg" alt="Reja perimetral de hierro sobre muro de hormigón" loading="lazy">
+                            <figcaption>Reja perimetral</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img4.jpeg" alt="Pérgola metálica con listones de madera" loading="lazy">
+                            <figcaption>Pérgola de madera</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img5.jpeg" alt="Vista inferior de pérgola con listones de madera" loading="lazy">
+                            <figcaption>Pérgola de madera</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img6.jpeg" alt="Pérgola de madera y hierro en patio" loading="lazy">
+                            <figcaption>Pérgola de madera</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img7.jpeg" alt="Cobertizo metálico con chapa en pasillo lateral" loading="lazy">
+                            <figcaption>Cobertizo metálico</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img8.jpeg" alt="Cobertizo metálico para vehículos" loading="lazy">
+                            <figcaption>Cobertizo para vehículos</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img9.jpeg" alt="Techo metálico instalado entre dos paredes" loading="lazy">
+                            <figcaption>Techo metálico</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img10.jpeg" alt="Cobertizo metálico con estructura de hierro" loading="lazy">
+                            <figcaption>Cobertizo metálico</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="estructuras">
+                            <img src="./img/img11.jpeg" alt="Escalera metálica con peldaños de madera y baranda de cables" loading="lazy">
+                            <figcaption>Escalera metálica</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="estructuras">
+                            <img src="./img/img12.jpeg" alt="Escalera metálica de dos tramos con peldaños de madera" loading="lazy">
+                            <figcaption>Escalera metálica</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="portones">
+                            <img src="./img/img13.jpeg" alt="Portón corredizo ciego de gran tamaño" loading="lazy">
+                            <figcaption>Portón corredizo ciego</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="estructuras">
+                            <img src="./img/img14.jpeg" alt="Baranda metálica para escalera interior" loading="lazy">
+                            <figcaption>Baranda de escalera</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="techos">
+                            <img src="./img/img15.jpeg" alt="Techo con chapa calada decorativa" loading="lazy">
+                            <figcaption>Techo con chapa calada</figcaption>
+                        </figure>
+
+                        <figure class="galeria-item" data-categoria="portones rejas">
+                            <img src="./img/img16.jpeg" alt="Portón corredizo con cerco de barrotes verticales" loading="lazy">
+                            <figcaption>Portón con cerco</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services" id="servicios">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Lo que hacemos</span>
+                    <h2>Nuestros <span>servicios</span></h2>
+                    <p>Fabricamos y reparamos todo tipo de estructuras metálicas a medida.</p>
+                    <span class="section-line"></span>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <span class="service-icon"><i class="fa-solid fa-helmet-safety"></i></span>
+                        <h3>Techos y estructuras</h3>
+                        <p>Cobertizos, pérgolas y estructuras metálicas resistentes y a medida.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-icon"><i class="fa-solid fa-fire-burner"></i></span>
+                        <h3>Parrillas</h3>
+                        <p>Parrillas y quinchos fabricados para disfrutar todo el año.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-icon"><i class="fa-solid fa-chair"></i></span>
+                        <h3>Muebles de hierro</h3>
+                        <p>Muebles y piezas de diseño en hierro con terminaciones a medida.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <span class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+                        <h3>Reparaciones</h3>
+                        <p>Reparación, mantenimiento y puesta en valor de estructuras metálicas.</p>
+                    </article>
+                </div>
+
+                <div class="services-cta reveal">
+                    <div>
+                        <h3>¿Tenés un proyecto en mente?</h3>
+                        <p>Contanos qué necesitás y te asesoramos sin cargo.</p>
+                    </div>
+                    <a class="btn btn-primary" href="https://wa.me/5493411234567" target="_blank" rel="noopener noreferrer">Consultanos</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacto">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo logo-light" aria-label="Herrería HyJ - Inicio">
+                    <span class="logo-main">HyJ</span>
+                    <span class="logo-sub">Herrería</span>
                 </a>
-
-                <a href="https://instagram.com" target="_blank" class="instagram">
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
-
-                <a href="https://wa.me/5493411234567" target="_blank" class="whatsapp">
-                    <i class="fa-brands fa-whatsapp"></i>
-                </a>
+                <p>Diseño, fabricación e instalación de estructuras metálicas en Roldán y la zona.</p>
+                <div class="footer-social">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/5493411234567" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
             </div>
 
-        </div>
-    </div>
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-info">
+                    <li><i class="fa-solid fa-phone"></i><a href="tel:+5493411234567">341 123 4567</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i><span>Perú 524, Roldán, Santa Fe</span></li>
+                    <li><i class="fa-solid fa-clock"></i><span>Lunes a sábado de 8 a 16 hs</span></li>
+                </ul>
+            </div>
+
+            <div class="footer-map">
+                <h3>Nos ubicamos</h3>
+                <iframe loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d837.5166775633147!2d-60.89583916016311!3d-32.896404439901794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95b6496547d1050b%3A0x96db75634cc8f606!2sPeru%20524%2C%20Rold%C3%A1n%2C%20Santa%20Fe!5e0!3m2!1ses!2sar!4v1782568641289!5m2!1ses!2sar" referrerpolicy="strict-origin-when-cross-origin" title="Ubicación de Herrería HyJ"></iframe>
+            </div>
         </div>
 
-       
-  </footer> 
-  <script src="./js/animacion.js"></script>
-    <script src="./js/menu.js"></script>
-    <!-- <script src="./js/galeria.js"></script> -->
-    <script src="./js/prueba.js"></script>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>© 2026 Herrería HyJ. Todos los derechos reservados.</p>
+                <a href="#inicio">Volver arriba <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/5493411234567" target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="./js/animacion.js" defer></script>
+    <script src="./js/menu.js" defer></script>
 </body>
 </html>
-
